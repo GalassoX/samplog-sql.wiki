@@ -1,4 +1,4 @@
-**samplog-SQL**
+## **samplog-SQL**
 
 Pagina inicial de la wiki de samplog-SQL
 
