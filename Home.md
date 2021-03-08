@@ -4,5 +4,5 @@ Pagina inicial de la wiki de samplog-SQL
 
 Funciones:
 * [Log](https://github.com/GalassoX/samplog-sql/wiki/Log)
-* LogEx
+* [LogEx](https://github.com/GalassoX/samplog-sql/wiki/LogEx)
 * ConnectDatabaseLogs
