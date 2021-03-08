@@ -3,6 +3,6 @@
 Pagina inicial de la wiki de samplog-SQL
 
 Funciones:
-* Log
+* [Log](https://github.com/GalassoX/samplog-sql/wiki/Log)
 * LogEx
 * ConnectDatabaseLogs
