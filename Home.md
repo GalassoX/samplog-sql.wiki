@@ -1,6 +1,6 @@
 ## **samplog-SQL**
 
-Pagina inicial de la wiki de samplog-SQL
+Wiki de samplog-SQL
 
 Funciones:
 * [Log](https://github.com/GalassoX/samplog-sql/wiki#Log)
