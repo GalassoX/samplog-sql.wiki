@@ -17,7 +17,7 @@ _**Ejemplo:**_
 ***
 
 ## LogEx
-Esta función se usa para hacer un log igualmente que en [Log](https://github.com/GalassoX/samplog-sql/wiki/Log) pero este tiene un parámetro más con el que puedes clasificarlo dependientemente del valor.
+Esta función se usa para hacer un log igualmente que en [Log](https://github.com/GalassoX/samplog-sql/wiki#Log) pero este tiene un parámetro más con el que puedes clasificarlo dependientemente del valor.
 
 _**Ejemplo:**_
 
